@@ -1,0 +1,14 @@
+{
+  "name": "Zeitsprung",
+  "short_name": "Zeitsprung",
+  "description": "Lerne Englisch und verdiene dir damit Zeit für Social Media.",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#14113A",
+  "theme_color": "#14113A",
+  "icons": [
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
